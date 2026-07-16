@@ -29,3 +29,9 @@ python autora/quickstart.py
 ```
 
 The script seeds AutoRA's built-in Weber-Fechner law synthetic experiment and prints the models AutoRA discovers over 5 cycles. (AutoRA's own quickstart references a `sin(x)` equation experiment module that has been removed from the current `autora`/`autora-synthetic` releases, so this uses one of the synthetic experiments that's actually shipped.)
+
+## Autoresearch skill (Claude Code)
+
+`.claude/skills/autoresearch/` vendors the `autoresearch` skill from [orchestra-research/AI-research-SKILLs](https://github.com/orchestra-research/AI-research-SKILLs) (MIT licensed, see the `LICENSE` file in that folder). It's a project-scoped skill: any Claude Code session opened in this repo can run `/autoresearch` (or Claude will pick it up automatically for research-planning tasks) to orchestrate an autonomous, two-loop research project — bootstrap literature/hypotheses, run fast "inner loop" experiments, periodically step back in an "outer loop" to synthesize findings, and eventually write up results.
+
+It expects a research workspace (`research-state.yaml`, `research-log.md`, `findings.md`, `experiments/`, etc. — see `templates/`) and routes to domain-specific skills (model training, evaluation, interpretability, ...) that aren't included here — this repo only vendors the orchestration skill itself, not the other 97 skills in the upstream library. To pull in more of them, run `npx @orchestra-research/ai-research-skills`.
