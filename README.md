@@ -35,3 +35,13 @@ The script seeds AutoRA's built-in Weber-Fechner law synthetic experiment and pr
 `.claude/skills/autoresearch/` vendors the `autoresearch` skill from [orchestra-research/AI-research-SKILLs](https://github.com/orchestra-research/AI-research-SKILLs) (MIT licensed, see the `LICENSE` file in that folder). It's a project-scoped skill: any Claude Code session opened in this repo can run `/autoresearch` (or Claude will pick it up automatically for research-planning tasks) to orchestrate an autonomous, two-loop research project — bootstrap literature/hypotheses, run fast "inner loop" experiments, periodically step back in an "outer loop" to synthesize findings, and eventually write up results.
 
 It expects a research workspace (`research-state.yaml`, `research-log.md`, `findings.md`, `experiments/`, etc. — see `templates/`) and routes to domain-specific skills (model training, evaluation, interpretability, ...) that aren't included here — this repo only vendors the orchestration skill itself, not the other 97 skills in the upstream library. To pull in more of them, run `npx @orchestra-research/ai-research-skills`.
+
+## Trading skills (Claude Code)
+
+Three more project-scoped skills live under `.claude/skills/` for trading workflows:
+
+- **`trading-research`** — structured market analysis: fetch price data (`yfinance`/`ccxt`), compute technical indicators (SMA/EMA, RSI, MACD, Bollinger, ATR), and produce an analysis report with charts. Analysis only — no buy/sell recommendations.
+- **`backtesting`** — implement and honestly evaluate trading strategies on historical data: no look-ahead, fees/slippage included, in-sample vs. out-of-sample reported separately, metrics benchmarked against buy-and-hold.
+- **`live-trading`** — broker/exchange connectivity (Alpaca, ccxt exchanges). Defaults to paper/testnet; live orders require explicit per-order confirmation, API keys come from environment variables only, and automated loops require user-defined position/loss caps.
+
+None of this is financial advice; the `live-trading` skill in particular moves real money when pointed at a live account — read its safety rules before use.
