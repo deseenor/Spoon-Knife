@@ -18,3 +18,14 @@ FIRECRAWL_API_KEY=your-api-key npm run scrape -- https://example.com
 ```
 
 The scraped page's Markdown content is printed to stdout.
+
+## Autoresearch (AutoRA)
+
+This repo also includes a quickstart script for [AutoRA](https://github.com/AutoResearch/autora) (the Automated Research Assistant, aka "Autoresearch"), which cycles an experimentalist, an experiment runner, and a theorist to automatically discover the equation behind a dataset.
+
+```bash
+pip install -r autora/requirements.txt
+python autora/quickstart.py
+```
+
+The script seeds AutoRA's built-in Weber-Fechner law synthetic experiment and prints the models AutoRA discovers over 5 cycles. (AutoRA's own quickstart references a `sin(x)` equation experiment module that has been removed from the current `autora`/`autora-synthetic` releases, so this uses one of the synthetic experiments that's actually shipped.)
