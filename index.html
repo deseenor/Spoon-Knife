@@ -10,15 +10,26 @@
 
 <body>
 
-<main class="card">
-  <img src="forkit.gif" id="octocat" alt="" />
+<main class="terminal">
+  <div class="terminal-titlebar">
+    <span class="dot dot-red"></span>
+    <span class="dot dot-yellow"></span>
+    <span class="dot dot-green"></span>
+    <span class="terminal-title">octocat@github: ~/Spoon-Knife</span>
+  </div>
 
-  <!-- Feel free to change this text here -->
-  <p>
-    Fork me? Fork you, @octocat!
-  </p>
+  <div class="terminal-body">
+    <img src="forkit.gif" id="octocat" alt="" />
 
-  <a class="fork-button" href="https://github.com/octocat/Spoon-Knife/fork">Fork this repo</a>
+    <p class="prompt-line"><span class="prompt">$</span> git fork octocat/Spoon-Knife</p>
+
+    <!-- Feel free to change this text here -->
+    <p class="output">
+      Fork me? Fork you, @octocat!<span class="cursor">&nbsp;</span>
+    </p>
+
+    <a class="fork-button" href="https://github.com/octocat/Spoon-Knife/fork">./fork_this_repo.sh</a>
+  </div>
 </main>
 
 </body>
