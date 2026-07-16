@@ -1,0 +1,9 @@
+{
+  "id": "spoon-knife-sample-plugin",
+  "name": "Spoon-Knife Sample Plugin",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "A minimal sample Obsidian plugin.",
+  "author": "",
+  "isDesktopOnly": false
+}
