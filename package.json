@@ -1,0 +1,14 @@
+{
+  "name": "spoon-knife-firecrawl",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scrape a URL with Firecrawl",
+  "type": "module",
+  "main": "firecrawl.js",
+  "scripts": {
+    "scrape": "node firecrawl.js"
+  },
+  "dependencies": {
+    "firecrawl": "^4.30.0"
+  }
+}
