@@ -1,1 +1,14 @@
 node_modules/
+
+# graphify: dated backups and local/machine-specific build state.
+# graph.json, graph.html, GRAPH_REPORT.md, manifest.json, cost.json,
+# .graphify_labels.json and cache/ stay tracked so the graph and its
+# incremental-build cache are shared with the team.
+graphify-out/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
+graphify-out/.graphify_build_state.json
+graphify-out/.graphify_labels.pending.json
+graphify-out/.graphify_labels.json.sig
+graphify-out/.graphify_partition_cache.json
+graphify-out/.graphify_root
+graphify-out/.graphify_python
+
