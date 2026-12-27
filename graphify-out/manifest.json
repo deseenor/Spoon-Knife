@@ -64,5 +64,29 @@
     "seen": 1798368857.2735677,
     "ast_hash": "71454e24675ba1e66f82c2bd013cc0fc",
     "semantic_hash": "71454e24675ba1e66f82c2bd013cc0fc"
+  },
+  ".claude/settings.json": {
+    "mtime": 1798370122.0491765,
+    "seen": 1798370142.1098807,
+    "ast_hash": "8eafe95f2f857d090df6c04324b234d1",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1798370122.0487788,
+    "seen": 1798370142.1099317,
+    "ast_hash": "83002ea5db332b40a385c8bc35c52169",
+    "semantic_hash": ""
+  },
+  "obsidian-plugin/package-lock.json": {
+    "mtime": 1798368630.3539813,
+    "seen": 1798370142.109941,
+    "ast_hash": "c57faa1af6d82dd7d14f0f325ccb2060",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1798368630.3539813,
+    "seen": 1798370142.1099486,
+    "ast_hash": "2f55f7764e7d5afd4b2e166d85380288",
+    "semantic_hash": ""
   }
 }
