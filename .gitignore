@@ -1,1 +1,6 @@
 node_modules/
+
+# graphify: local state, not shareable
+graphify-out/cache/
+graphify-out/cost.json
+graphify-out/.graphify_*
