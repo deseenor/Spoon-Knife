@@ -24,10 +24,10 @@
     "semantic_hash": "28f507cdb2a53173a4a2768ba2559615"
   },
   "obsidian-plugin/package.json": {
-    "mtime": 1798361762.8843036,
-    "seen": 1798361896.5573232,
-    "ast_hash": "9819096d59cac11f4bd41f7a38cc1e5f",
-    "semantic_hash": "9819096d59cac11f4bd41f7a38cc1e5f"
+    "mtime": 1798362048.2237687,
+    "seen": 1798362150.4046834,
+    "ast_hash": "9fac709c1cd77d2b08903ed6c875e0ea",
+    "semantic_hash": "9fac709c1cd77d2b08903ed6c875e0ea"
   },
   "obsidian-plugin/tsconfig.json": {
     "mtime": 1798361762.8843036,
@@ -60,9 +60,15 @@
     "semantic_hash": "629c5cca0d6294a9b00babe63dddc41d"
   },
   "obsidian-plugin/README.md": {
-    "mtime": 1798361762.8843036,
-    "seen": 1798361896.5573318,
-    "ast_hash": "71454e24675ba1e66f82c2bd013cc0fc",
-    "semantic_hash": "71454e24675ba1e66f82c2bd013cc0fc"
+    "mtime": 1798362048.2240212,
+    "seen": 1798362150.4046903,
+    "ast_hash": "f5827401452a5929601b13810578b46b",
+    "semantic_hash": "f5827401452a5929601b13810578b46b"
+  },
+  "obsidian-plugin/install-vault.mjs": {
+    "mtime": 1798362048.2120743,
+    "seen": 1798362150.4046762,
+    "ast_hash": "635b64e9cfe003219366de13df8c8aab",
+    "semantic_hash": "635b64e9cfe003219366de13df8c8aab"
   }
 }
