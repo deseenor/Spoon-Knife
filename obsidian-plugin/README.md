@@ -15,5 +15,15 @@ npm run dev
 npm run build
 ```
 
-Produces `main.js`. To try it in Obsidian, copy `manifest.json` and `main.js` into
-`<vault>/.obsidian/plugins/spoon-knife-sample-plugin/` and enable the plugin.
+Produces `main.js`.
+
+## Install into a vault
+
+```bash
+npm run install:vault -- /path/to/vault
+```
+
+Builds the plugin, checks that name and version match in `manifest.json` and
+`package.json`, and copies `manifest.json` and `main.js` into
+`<vault>/.obsidian/plugins/spoon-knife-sample-plugin/`. The vault path can also be
+set with the `OBSIDIAN_VAULT` environment variable. Then enable the plugin in Obsidian.
